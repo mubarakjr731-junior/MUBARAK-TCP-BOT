@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="MUBARAK TCP BOT web control panel">
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css"><title>MUBARAK TCP BOT</title>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">A</div><div><b>MUBARAK TCP BOT</b><small>WEB CONTROL CENTER</small></div></div><span class="pill">PWA READY</span></header>
+<main>
+<section class="hero"><p class="eyebrow">CONTROL PANEL</p><h1>Your bot.<br><span>One dashboard.</span></h1><p class="muted">Manage the existing MUBARAK bot process from your phone or desktop.</p></section>
+<section class="card">
+ <div class="cardhead"><div><h2>Connection</h2><p class="muted">Enter your private web access token.</p></div><span id="statusDot" class="dot"></span></div>
+ <label for="token">WEB ACCESS TOKEN</label>
+ <div class="tokenrow"><input id="token" type="password" autocomplete="off" placeholder="Paste server token"><button id="saveToken" class="secondary">Save</button></div>
+ <div class="statusrow"><span id="statusText">Not connected</span><button id="refresh" class="secondary">Refresh</button></div>
+ <div class="actions"><button id="start" class="primary">▶ Start bot</button><button id="stop" class="danger">■ Stop bot</button></div>
+ <p id="message" class="message" role="status">Web interface can be cached for offline viewing. Bot controls require a live server connection.</p>
+</section>
+<section class="card">
+ <div class="cardhead"><div><h2>Bot logs</h2><p class="muted">Latest output from main.py and the bot.</p></div><button id="loadLogs" class="secondary">Load logs</button></div>
+ <pre id="logs">Logs will appear here after the bot starts.</pre>
+</section>
+<section class="note"><b>Offline mode</b><p>The dashboard shell is cached after your first visit. Starting, stopping, login, TCP connections, music and commands still require the server and internet.</p></section>
+</main>
+<footer>MUBARAK TCP BOT · Keep your web token private.</footer>
+<script src="/app.js" defer></script>
+</body></html>
