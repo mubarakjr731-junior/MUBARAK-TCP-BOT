@@ -1,0 +1,14 @@
+requests
+httpx
+protobuf
+pycryptodome
+psutil
+urllib3
+protobuf-decoder
+aiohttp
+cfonts
+edge-tts
+imageio-ffmpeg
+
+fastapi
+uvicorn[standard]
