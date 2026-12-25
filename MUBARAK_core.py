@@ -527,7 +527,7 @@ async def _rce6u8(client_http, data, release_version, server_url):
         base_urls.append(server_url)
     for base in base_urls:
         try:
-            url = f'{base.rstrip('/')}/MajorLogin'
+            url = f"{base.rstrip('/')}/MajorLogin"
             req_headers = {'Accept': '*/*', 'Accept-Encoding': 'deflate, gzip', 'Content-Type': 'application/x-www-form-urlencoded', 'ReleaseVersion': str(release_version), 'User-Agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'X-GA': 'v1 1', 'X-GA-SV': str(int(time.time())), 'X-Unity-Version': '2018.4.12f1'}
             response = await client_http.post(url, headers=req_headers, data=data)
             if response.status_code not in (200, 201) or len(response.content) < 40:
